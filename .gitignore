@@ -1,0 +1,19 @@
+# Common ignores
+.DS_Store
+Thumbs.db
+node_modules/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.env
+dist/
+build/
+bin/
+obj/
+.vscode/
+*.exe
+*.dll
+*.so
